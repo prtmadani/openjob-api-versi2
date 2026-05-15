@@ -1,0 +1,22 @@
+{
+    "name": "openjob-consumer",
+    "version": "1.0.0",
+    "description": "OpenJob Consumer App - RabbitMQ consumer with email notification",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "node src/index.js",
+        "start:dev": "nodemon src/index.js"
+    },
+    "dependencies": {
+        "amqplib": "^0.10.4",
+        "dotenv": "^17.4.2",
+        "nodemailer": "^6.9.16",
+        "pg": "^8.20.0"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.14"
+    },
+    "engines": {
+        "node": ">=18"
+    }
+}
